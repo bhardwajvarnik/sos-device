@@ -1,0 +1,14 @@
+# Arduino / PlatformIO build artifacts
+.pio/
+.vscode/
+build/
+*.hex
+*.bin
+*.elf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Personal config (if you later split secrets into a header)
+secrets.h
